@@ -1,20 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Coco Choi — Creative Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <style>
-    /* Prevent iOS tap highlight and text selection on interactive elements */
-    canvas { touch-action: manipulation; }
-    * { -webkit-tap-highlight-color: transparent; }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0a12" />
+  <meta name="color-scheme" content="dark" />
+  <!-- title, description, canonical, Open Graph and JSON-LD are generated from
+       src/data/content.js by build/site-plugin.js — edit them there, not here -->
+  <!--site:head:start--><!--site:head:end-->
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c0a12'/%3E%3Cg stroke='%23B9A6FF' stroke-width='1.5' fill='none'%3E%3Cline x1='8' y1='10' x2='22' y2='8'/%3E%3Cline x1='8' y1='10' x2='12' y2='24'/%3E%3Cline x1='22' y1='8' x2='24' y2='22'/%3E%3Cline x1='12' y1='24' x2='24' y2='22'/%3E%3C/g%3E%3Cg fill='%23F3EEFA'%3E%3Ccircle cx='8' cy='10' r='2.6'/%3E%3Ccircle cx='22' cy='8' r='2.2'/%3E%3Ccircle cx='12' cy='24' r='2.2'/%3E%3Ccircle cx='24' cy='22' r='2.2'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <!-- the hero's 3D scene comes from these two hosts; opening the connections early saves a round trip -->
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="preconnect" href="https://prod.spline.design" crossorigin>
 </head>
 <body>
-<div id="root"></div>
-<script type="module" src="/src/main.jsx"></script>
+  <div id="root"><!--site:prerender:start--><!--site:prerender:end--></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <!-- Spline runtime: registers the <spline-viewer> custom element used by SplineScene -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.97/build/spline-viewer.js"></script>
 </body>
 </html>
